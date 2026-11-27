@@ -3,6 +3,13 @@
   "description": "Claude · Gemini · ChatGPT · Meta 공식 업데이트와 주목할 AI 논문",
   "entries": [
     {
+      "slug": "2026-11-27-daily",
+      "date": "2026-11-27",
+      "mode": "daily",
+      "count": 7,
+      "one_liner": "AI가 과학 실험과 로봇으로 넓어지고, 검색은 내 정보를 참고해요."
+    },
+    {
       "slug": "2026-11-18-daily",
       "date": "2026-11-18",
       "mode": "daily",
